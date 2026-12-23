@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.mailing.lingxing-copy-command-bot</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/mailing/Library/Application Support/LingxingSync/feishu_copy_command_bot.py</string>
+        <string>--host</string>
+        <string>127.0.0.1</string>
+        <string>--port</string>
+        <string>8088</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>TZ</key>
+        <string>Asia/Shanghai</string>
+        <key>PYTHONPYCACHEPREFIX</key>
+        <string>/tmp/lingxing_pycache</string>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync/logs/copy_command_bot.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync/logs/copy_command_bot.log</string>
+</dict>
+</plist>

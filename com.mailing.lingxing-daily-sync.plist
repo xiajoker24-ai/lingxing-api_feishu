@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.mailing.lingxing-daily-sync</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/mailing/Library/Application Support/LingxingSync/run_daily_sync.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync</string>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>14</integer>
+        <key>Minute</key>
+        <integer>55</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+    <key>KeepAlive</key>
+    <false/>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>ThrottleInterval</key>
+    <integer>60</integer>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>TZ</key>
+        <string>Asia/Shanghai</string>
+        <key>PYTHONPYCACHEPREFIX</key>
+        <string>/tmp/lingxing_pycache</string>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync/logs/daily_sync.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/mailing/Library/Application Support/LingxingSync/logs/daily_sync.log</string>
+</dict>
+</plist>
